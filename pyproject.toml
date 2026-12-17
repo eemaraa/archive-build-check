@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "archive-build-check"
+version = "0.1.0"
+description = "Check required build files in the exact ZIP you ship."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {file = "LICENSE"}
+dependencies = []
+
+[project.scripts]
+archive-build-check = "archive_build_check.cli:main"
+
+[tool.setuptools]
+packages = ["archive_build_check"]

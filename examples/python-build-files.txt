@@ -1,0 +1,5 @@
+# Required files in the built-in example, and in this project's source ZIP.
+pyproject.toml
+archive_build_check/__init__.py
+archive_build_check/__main__.py
+archive_build_check/cli.py
